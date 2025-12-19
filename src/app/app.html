@@ -1,0 +1,18 @@
+<mat-toolbar color="primary">
+  <span>{{ title }}</span>
+  
+  <div class="spacer"></div>
+  
+  <a mat-button routerLink="/products">
+    Products
+  </a>
+  
+  <button mat-icon-button routerLink="/cart">
+    <mat-icon [matBadge]="cartService.cartCount()" 
+              matBadgeColor="accent">shopping_cart</mat-icon>
+  </button>
+</mat-toolbar>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
